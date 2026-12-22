@@ -151,7 +151,7 @@ means something; the general model is better used for what it's good at, like de
 ## Run it yourself
 
 ```bash
-git clone https://github.com/Gaova777/bioclip-colombia.git
+git clone https://github.com/JdgoGaova7/bioclip-colombia.git
 cd bioclip-colombia
 uv sync
 uv run pytest -q

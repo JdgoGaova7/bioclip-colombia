@@ -10,7 +10,7 @@ from bioclip_co.ports.field_guide import Note
 
 API = "https://en.wikipedia.org/w/api.php"
 # Wikimedia throttles generic user agents hard; their policy asks for a name and a way to reach the author
-USER_AGENT = "bioclip-colombia/0.1 (https://github.com/Gaova777/bioclip-colombia)"
+USER_AGENT = "bioclip-colombia/0.1 (https://github.com/JdgoGaova7/bioclip-colombia)"
 MAX_CHARS = 1500  # enough for a plumage description, short enough for a small model's prompt
 
 

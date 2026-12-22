@@ -78,7 +78,7 @@ export default function App() {
     <>
       <nav className="topbar">
         <span className="brand">bioclip-colombia</span>
-        <a href="https://github.com/Gaova777/bioclip-colombia">GitHub</a>
+        <a href="https://github.com/JdgoGaova7/bioclip-colombia">GitHub</a>
       </nav>
       <header className="cover" style={{ backgroundImage: `url(${photo})` }}>
         <div className="cover-text">
@@ -182,7 +182,7 @@ export default function App() {
         </p>
         <p>Photos from iNaturalist: {SAMPLES.map((s) => s.credit).join(' · ')}.</p>
         <p>
-          <a href="https://github.com/Gaova777/bioclip-colombia">Code on GitHub</a>
+          <a href="https://github.com/JdgoGaova7/bioclip-colombia">Code on GitHub</a>
         </p>
       </footer>
     </>
